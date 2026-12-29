@@ -1,6 +1,6 @@
 # NeetCode Solutions — @JAlazer
 
-> Synced automatically from [NeetCode.io](https://neetcode.io) · Repository: `neetcode-submissions-oe65h97y`
+> Synced automatically from [NeetCode.io](https://neetcode.io) · Repository: `ds-and-algo-prep`
 
 ---
 
